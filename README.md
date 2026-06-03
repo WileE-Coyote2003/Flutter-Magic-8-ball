@@ -1,16 +1,67 @@
-# magic_8_ball
+🎱 Magic 8 Ball App
 
-A new Flutter project.
+A simple Flutter application that simulates a Magic 8 Ball. Users can tap the ball to receive random answers to their yes-or-no questions.
 
-## Getting Started
+✨ Features
 
-This project is a starting point for a Flutter application.
+* Randomized responses
+* Interactive user interface
+* Tap-to-generate predictions
+* Lightweight and beginner-friendly Flutter project
+* Responsive design for Android and iOS
 
-A few resources to get you started if this is your first Flutter project:
+🛠️ Technologies Used
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* Flutter
+* Dart
+* Material Design
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+📂 Project Structure
+
+lib/
+└── main.dart
+assets/
+└── images/
+    ├── ball1.png
+    ├── ball2.png
+    ├── ball3.png
+    ├── ball4.png
+    └── ball5.png
+
+🚀 Getting Started
+
+Prerequisites
+
+* Flutter SDK
+* Dart SDK
+* Android Studio or VS Code
+
+Installation
+
+1. Clone the repository
+
+git clone https://github.com/your-username/magic-8-ball.git
+
+2. Navigate to the project directory
+
+cd magic-8-ball
+
+3. Install dependencies
+
+flutter pub get
+
+4. Run the application
+
+flutter run
+
+📚 Learning Outcomes
+
+This project was developed to practice:
+
+* Flutter widgets
+* StatefulWidget and state management
+* Random number generation
+* Asset management
+* User interaction handling
+
+This project is for educational purpose
